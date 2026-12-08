@@ -1,8 +1,7 @@
-<!DOCTYPE html>
+
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<title>El Yasmine – Menù</title>
+
 <meta name="claude:search" content="Menù digitale di El Yasmine, gastronomia marocchina a Modena, con indirizzo e numero per chiamare o scrivere su WhatsApp. Si consultano colazioni, tajine, couscous, griglia, sandwich, tè e bevande, con nomi in italiano e arabo. Stile nero e oro con lanterne e arco orientale; simile a un menù di ristorante marocchino.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
